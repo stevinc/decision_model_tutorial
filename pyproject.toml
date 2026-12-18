@@ -1,0 +1,17 @@
+[project]
+name = "decision-model-attempts"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Stefano Vincenzi", email = "stefano.vincenzi@accenture.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+decision-model-attempts = "decision_model_attempts:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
